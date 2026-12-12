@@ -12,8 +12,8 @@ API = "https://api.imagine.art/v1"
 KEY = os.environ.get("IMAGINE_API_KEY") or sys.exit("Set IMAGINE_API_KEY (see .env.example)")
 HEADERS = {"Authorization": f"Bearer {KEY}"}
 
-FRAME_PROMPT = "Low angle at the waterline of a misty arctic sea, a small red kayak with a kayaker in the foreground, the dark sea surface starting to bulge as a huge whale rises just beside it, cinematic photo"
-VIDEO_PROMPT = "A huge whale breaches out of a misty arctic sea right beside a small red kayak, water cascading off its body in slow motion while the kayaker freezes in awe. Low angle at the waterline, camera tilting up with the whale. Sound: deep whale call, crashing water, the kayak creaking."
+FRAME_PROMPT = "Real 35mm stunt-film still, shoulder-height camera a few metres behind a young runner in his early 20s wearing a plain grey hoodie, black track pants and worn trainers, running across a flat gravel rooftop at dawn toward a low waist-high metal railing at the roof's edge. Directly beyond the railing, clearly visible, is the flat roof of the next building at exactly the same height, separated by a narrow gap about two metres wide, its gravel surface and a low parapet in plain view, so the jump is short and believable. Soft blue dawn light, pale sky, the rest of the city low and softly out of focus far behind. Kodak Vision3 250D grain, muted true-to-life colour, real fabric, correct anatomy. No text, no signs, no logos, no watermarks, no CGI sheen, no HDR."
+VIDEO_PROMPT = "Parkour at dawn. A young runner in a grey hoodie sprints across the gravel rooftop, vaults the railing with both hands and drops a short distance onto the next roof, landing on his feet and rolling forward, camera chasing behind at shoulder height. Real stunt-film look, real weight and momentum, city in soft blue dawn light, correct anatomy, no text. Sound: footsteps on gravel, breath, wind, the landing."
 
 
 def generate(kind, body):

@@ -6,7 +6,7 @@
 
 [![GitHub stars](https://img.shields.io/github/stars/imagine-art/kling-4-api?style=flat&label=stars)](https://github.com/imagine-art/kling-4-api) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE) [![Powered by ImagineArt](https://img.shields.io/badge/Powered_by-ImagineArt-111111)](https://platform.imagine.art/models/kling/kling-4?utm_source=github&utm_medium=repo&utm_campaign=kling-4-api&utm_content=badge)
 
-<p align="center"><img src="./assets/hero.gif" width="800" alt="Kling 4 API example clip: A huge whale breaches out of a misty arctic sea right beside a small red kayak, water cascading off its body i"></p>
+<p align="center"><img src="./assets/hero.gif" width="800" alt="Kling 4 API example clip: parkour runner vaults a rooftop railing at dawn"></p>
 
 <p align="center"><a href="./assets/clips/hero.mp4">▶ Watch with sound</a> · <a href="https://platform.imagine.art/models/kling/kling-4?utm_source=github&utm_medium=repo&utm_campaign=kling-4-api&utm_content=hero">Try Kling 4 on ImagineArt</a></p>
 
@@ -61,81 +61,43 @@ Real 35mm film still, eye-level medium shot, 40mm lens. An old man in his late 7
 
 Real Kling 4 clips with the exact prompts that made them. Click a clip to watch with sound, copy the prompt, or run it on ImagineArt.
 
-### Cinematic · 5 s
+### Parkour at dawn · 5 s
 
-<a href="./assets/clips/hero.mp4"><img src="./assets/hero.gif" width="640" alt="Kling 4 hero example clip, silent preview"></a>
+<a href="./assets/clips/hero.mp4"><img src="./assets/hero.gif" width="640" alt="Kling 4 example: parkour runner vaults a rooftop railing at dawn, silent preview"></a>
 
 Video prompt (`kling-4.0`, 5 s, 720p):
 
 ```text
-A huge whale breaches out of a misty arctic sea right beside a small red kayak, water cascading off its body in slow motion while the kayaker freezes in awe. Low angle at the waterline, camera tilting up with the whale. Sound: deep whale call, crashing water, the kayak creaking.
+Parkour at dawn. A young runner in a grey hoodie sprints across the gravel rooftop, vaults the railing with both hands and drops a short distance onto the next roof, landing on his feet and rolling forward, camera chasing behind at shoulder height. Real stunt-film look, real weight and momentum, city in soft blue dawn light, correct anatomy, no text. Sound: footsteps on gravel, breath, wind, the landing.
 ```
 
-<details><summary>Start frame prompt (imagineart-2.0, 16:9)</summary>
+<details><summary>Start frame prompt (seedream-v5.5, 16:9)</summary>
 
 ```text
-Low angle at the waterline of a misty arctic sea, a small red kayak with a kayaker in the foreground, the dark sea surface starting to bulge as a huge whale rises just beside it, cinematic photo
+Real 35mm stunt-film still, shoulder-height camera a few metres behind a young runner in his early 20s wearing a plain grey hoodie, black track pants and worn trainers, running across a flat gravel rooftop at dawn toward a low waist-high metal railing at the roof's edge. Directly beyond the railing, clearly visible, is the flat roof of the next building at exactly the same height, separated by a narrow gap about two metres wide, its gravel surface and a low parapet in plain view, so the jump is short and believable. Soft blue dawn light, pale sky, the rest of the city low and softly out of focus far behind. Kodak Vision3 250D grain, muted true-to-life colour, real fabric, correct anatomy. No text, no signs, no logos, no watermarks, no CGI sheen, no HDR.
 ```
 </details>
 
 [Run this prompt on ImagineArt →](https://platform.imagine.art/models/kling/kling-4?utm_source=github&utm_medium=repo&utm_campaign=kling-4-api&utm_content=example-hero)
 
-### Action · 5 s
+### Bike courier in the rain · 5 s
 
-<a href="./assets/clips/motion.mp4"><img src="./assets/previews/motion.gif" width="640" alt="Kling 4 motion example clip, silent preview"></a>
-
-Video prompt (`kling-4.0`, 5 s, 720p):
-
-```text
-A dancer spins through ankle-deep water in an abandoned warehouse, every step throwing arcs of spray lit by one shaft of sunlight. Camera circles her at waist height. Sound: splashing steps, echoing drips, her breathing.
-```
-
-<details><summary>Start frame prompt (imagineart-2.0, 16:9)</summary>
-
-```text
-A dancer in a simple grey outfit mid-spin in ankle-deep water inside an abandoned warehouse, arcs of spray around her feet lit by one shaft of sunlight from a high window, waist-height camera, cinematic photo
-```
-</details>
-
-[Run this prompt on ImagineArt →](https://platform.imagine.art/models/kling/kling-4?utm_source=github&utm_medium=repo&utm_campaign=kling-4-api&utm_content=example-motion)
-
-### Car · 5 s
-
-<a href="./assets/clips/speed.mp4"><img src="./assets/previews/speed.gif" width="640" alt="Kling 4 speed example clip, silent preview"></a>
+<a href="./assets/clips/action.mp4"><img src="./assets/previews/action.gif" width="640" alt="Kling 4 example: bike courier rides through rainy night traffic, silent preview"></a>
 
 Video prompt (`kling-4.0`, 5 s, 720p):
 
 ```text
-A plain unmarked sports car drifts around a neon-lit hairpin at night, tire smoke billowing into the city lights. No text, decals or logos anywhere. Low drone sweep over the turn. Sound: engine screaming, tires squealing, echo off the buildings.
+A bike courier rides through rainy night traffic, weaving between the slow cars, the camera tracking alongside him from the pavement at waist height, headlights and reflections on wet asphalt. Real 35mm film look, one bicycle with two round wheels turning naturally, his legs pedalling, correct anatomy, no text. Sound: rain, tyres hissing, a car horn.
 ```
 
-<details><summary>Start frame prompt (imagineart-2.0, 16:9)</summary>
+<details><summary>Start frame prompt (seedream-v5.5, 16:9)</summary>
 
 ```text
-High drone view of a plain unmarked dark grey sports car with no text, decals, stickers or logos anywhere, drifting around a neon-lit hairpin turn at night, tire smoke billowing, city lights all around, cinematic photo
+Real 35mm film still, documentary street photography, medium-wide side-on shot from the pavement at waist height: one bike courier in his late 20s in a dark waterproof jacket with the hood up and a plain black backpack rides one plain black city bicycle from left to right along a wet city street at night, the whole person and the whole bicycle visible, small in the frame, simple clean bicycle frame with two round wheels. Slow cars beside him with red tail lights, light rain, wet asphalt with soft reflections of street lamps. Natural motion blur in the background, rider sharp. Kodak Vision3 500T grain, muted true-to-life colour, natural street light only, correct anatomy, one bicycle only. No text, no logos, no readable number plates, no signs, no watermarks, no CGI sheen, no HDR.
 ```
 </details>
 
-[Run this prompt on ImagineArt →](https://platform.imagine.art/models/kling/kling-4?utm_source=github&utm_medium=repo&utm_campaign=kling-4-api&utm_content=example-speed)
-
-### Close-up · 5 s
-
-<a href="./assets/clips/detail.mp4"><img src="./assets/previews/detail.gif" width="640" alt="Kling 4 detail example clip, silent preview"></a>
-
-Video prompt (`kling-4.0`, 5 s, 720p):
-
-```text
-Close-up of hands tearing open a fresh croissant, flaky layers stretching and crumbs falling in slow motion, soft morning window light. Sound: the crisp crackle of the pastry.
-```
-
-<details><summary>Start frame prompt (imagineart-2.0, 16:9)</summary>
-
-```text
-Close-up of two hands holding a fresh golden croissant about to tear it open, flaky layers, soft morning window light, shallow depth of field, food photo
-```
-</details>
-
-[Run this prompt on ImagineArt →](https://platform.imagine.art/models/kling/kling-4?utm_source=github&utm_medium=repo&utm_campaign=kling-4-api&utm_content=example-detail)
+[Run this prompt on ImagineArt →](https://platform.imagine.art/models/kling/kling-4?utm_source=github&utm_medium=repo&utm_campaign=kling-4-api&utm_content=example-action)
 
 ## Quickstart (60 seconds)
 
@@ -197,7 +159,7 @@ claude mcp add --transport http --scope user ImagineArt https://mcp.imagine.art 
 | Input | Type | Required | Range | Example |
 |---|---|---|---|---|
 | `image_url` | string (URL) | yes | public image URL, up to 2,048 characters | `"https://…/start.jpg"` |
-| `prompt` | string | no | 1 to 2,000 characters | `"A huge whale breaches …"` |
+| `prompt` | string | no | 1 to 2,000 characters | `"Parkour at dawn. A young …"` |
 | `duration` | string | no | "3" to "30" seconds | `"5"` |
 | `resolution` | string | no | "720p" or "1080p" | `"720p"` |
 
@@ -207,8 +169,8 @@ Output is MP4 with an AAC stereo track. Live list: `GET https://api.imagine.art/
 
 Formula: Start image: subject + place + light. Video prompt: action + camera move + `Sound:` what you hear.
 
-- Lead with the action and the physics (`water cascading off its body in slow motion`).
-- Name one camera move per clip (`camera tilting up with the whale`).
+- Lead with the action and the physics (`vaults the railing with both hands and drops a short distance onto the next roof`).
+- Name one camera move per clip (`camera chasing behind at shoulder height`).
 - Keep text, logos and signs out of the start image: the model keeps whatever is there.
 - Use 720p to try ideas, then rerun the keeper at 1080p.
 
