@@ -51,11 +51,11 @@ A paper boat sails down a rain-flooded city street at night, neon reflections ri
 
 ## Kling 4 examples
 
-Real Kling 4 clips with the exact prompts that made them. Click a frame to watch with sound, copy the prompt, or run it on ImagineArt.
+Real Kling 4 clips with the exact prompts that made them. Click a clip to watch with sound, copy the prompt, or run it on ImagineArt.
 
 ### Cinematic · 5 s
 
-<a href="./assets/clips/hero.mp4"><img src="./assets/frames/hero.jpg" width="640" alt="Kling 4 hero example start frame"></a>
+<a href="./assets/clips/hero.mp4"><img src="./assets/hero.gif" width="640" alt="Kling 4 hero example clip, silent preview"></a>
 
 Video prompt (`kling-4.0`, 5 s, 720p):
 
@@ -74,7 +74,7 @@ Low angle at the waterline of a misty arctic sea, a small red kayak with a kayak
 
 ### Action · 5 s
 
-<a href="./assets/clips/motion.mp4"><img src="./assets/frames/motion.jpg" width="640" alt="Kling 4 motion example start frame"></a>
+<a href="./assets/clips/motion.mp4"><img src="./assets/previews/motion.gif" width="640" alt="Kling 4 motion example clip, silent preview"></a>
 
 Video prompt (`kling-4.0`, 5 s, 720p):
 
@@ -93,7 +93,7 @@ A dancer in a simple grey outfit mid-spin in ankle-deep water inside an abandone
 
 ### Car · 5 s
 
-<a href="./assets/clips/speed.mp4"><img src="./assets/frames/speed.jpg" width="640" alt="Kling 4 speed example start frame"></a>
+<a href="./assets/clips/speed.mp4"><img src="./assets/previews/speed.gif" width="640" alt="Kling 4 speed example clip, silent preview"></a>
 
 Video prompt (`kling-4.0`, 5 s, 720p):
 
@@ -112,7 +112,7 @@ High drone view of a plain unmarked dark grey sports car with no text, decals, s
 
 ### Close-up · 5 s
 
-<a href="./assets/clips/detail.mp4"><img src="./assets/frames/detail.jpg" width="640" alt="Kling 4 detail example start frame"></a>
+<a href="./assets/clips/detail.mp4"><img src="./assets/previews/detail.gif" width="640" alt="Kling 4 detail example clip, silent preview"></a>
 
 Video prompt (`kling-4.0`, 5 s, 720p):
 
