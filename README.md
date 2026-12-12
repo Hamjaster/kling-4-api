@@ -27,7 +27,8 @@ Looking for the cheapest Kling 4 API? At these list prices ImagineArt costs less
 
 The same start frame and the same prompt, 5 seconds on each of four video models. Sound is on in every clip.
 
-<p align="center"><img src="./assets/compare.gif" width="800" alt="One paper boat prompt and start frame run on Magi 2, Kling 4, Seedance 2.5 and MiniMax H3"></p>
+<p align="center"><img src="./assets/compare.gif" width="800" alt="One tea-pouring prompt and start frame run on Magi 2, Kling 4, Seedance 2.5 and MiniMax H3"></p>
+<p align="center"><a href="./assets/clips/compare-grid.mp4">▶ Watch all 4 with sound</a> (each model's sound plays in turn)</p>
 
 | Model | Repo | 5 s clip on ImagineArt | Watch |
 |---|---|---|---|
@@ -37,8 +38,15 @@ The same start frame and the same prompt, 5 seconds on each of four video models
 | MiniMax H3 | [imagine-art/minimax-h3-api](https://github.com/imagine-art/minimax-h3-api) | $0.165 (768p) | [clip with sound](https://github.com/imagine-art/minimax-h3-api/blob/main/assets/clips/compare.mp4) |
 
 ```text
-A paper boat sails down a rain-flooded city street at night, neon reflections rippling around it, a cat watching from a doorway as it passes. Low camera at water level following the boat. Sound: rain, trickling water, distant thunder.
+He pours the tea slowly, steam rising through the sunlight, he sets the kettle down, looks out the window and gives a small smile. Locked-off camera. Sound: kettle pour, cup clink, birds outside, quiet room.
 ```
+
+<details><summary>Start frame prompt (seedream-v5.5, 16:9)</summary>
+
+```text
+Real 35mm film still, eye-level medium shot, 40mm lens. An old man in his late 70s with white stubble, thinning white hair and a lined face, wearing a grey wool cardigan over a plain collared shirt, sits at a small worn wooden kitchen table by a window in the early morning. He holds an old steel kettle with a clearly visible dent in its side, the spout just above an empty clear glass cup on the table, about to pour; nothing is pouring yet, the glass is completely empty and dry. A thin wisp of steam rises from the kettle spout. Very low, warm golden sunrise light comes through the window at a shallow angle, long warm shadows across the table, the steam glowing in the light, a small potted plant on the sill, a simple plain kitchen behind him slightly out of focus. Kodak Portra 400 grain, muted true-to-life colour, real skin texture with pores, age spots and fine wrinkles, real wool texture, real scratches on the steel. Correct hands with five fingers each. No text, no labels, no logos, no watermarks, no CGI sheen, no HDR.
+```
+</details>
 
 ## Contents
 
@@ -51,11 +59,11 @@ A paper boat sails down a rain-flooded city street at night, neon reflections ri
 
 ## Kling 4 examples
 
-Real Kling 4 clips with the exact prompts that made them. Click a frame to watch with sound, copy the prompt, or run it on ImagineArt.
+Real Kling 4 clips with the exact prompts that made them. Click a clip to watch with sound, copy the prompt, or run it on ImagineArt.
 
 ### Cinematic · 5 s
 
-<a href="./assets/clips/hero.mp4"><img src="./assets/frames/hero.jpg" width="640" alt="Kling 4 hero example start frame"></a>
+<a href="./assets/clips/hero.mp4"><img src="./assets/hero.gif" width="640" alt="Kling 4 hero example clip, silent preview"></a>
 
 Video prompt (`kling-4.0`, 5 s, 720p):
 
@@ -74,7 +82,7 @@ Low angle at the waterline of a misty arctic sea, a small red kayak with a kayak
 
 ### Action · 5 s
 
-<a href="./assets/clips/motion.mp4"><img src="./assets/frames/motion.jpg" width="640" alt="Kling 4 motion example start frame"></a>
+<a href="./assets/clips/motion.mp4"><img src="./assets/previews/motion.gif" width="640" alt="Kling 4 motion example clip, silent preview"></a>
 
 Video prompt (`kling-4.0`, 5 s, 720p):
 
@@ -93,7 +101,7 @@ A dancer in a simple grey outfit mid-spin in ankle-deep water inside an abandone
 
 ### Car · 5 s
 
-<a href="./assets/clips/speed.mp4"><img src="./assets/frames/speed.jpg" width="640" alt="Kling 4 speed example start frame"></a>
+<a href="./assets/clips/speed.mp4"><img src="./assets/previews/speed.gif" width="640" alt="Kling 4 speed example clip, silent preview"></a>
 
 Video prompt (`kling-4.0`, 5 s, 720p):
 
@@ -112,7 +120,7 @@ High drone view of a plain unmarked dark grey sports car with no text, decals, s
 
 ### Close-up · 5 s
 
-<a href="./assets/clips/detail.mp4"><img src="./assets/frames/detail.jpg" width="640" alt="Kling 4 detail example start frame"></a>
+<a href="./assets/clips/detail.mp4"><img src="./assets/previews/detail.gif" width="640" alt="Kling 4 detail example clip, silent preview"></a>
 
 Video prompt (`kling-4.0`, 5 s, 720p):
 
@@ -220,7 +228,7 @@ Made a good Kling 4 clip? [Share the prompt](https://github.com/imagine-art/klin
 
 **Can I use the videos commercially?** See ImagineArt's terms on [platform.imagine.art](https://platform.imagine.art/?utm_source=github&utm_medium=repo&utm_campaign=kling-4-api&utm_content=faq-terms).
 
-**Kling 4 vs Seedance 2.5: which should I use?** Kling 4: 3 to 30 s, 720p or 1080p. Seedance 2.5: 3 to 12 s, 480p to 1080p, multi-shot prompts. Both made the same paper boat clip [above](#same-prompt-4-models); see [Seedance 2.5 API](https://github.com/imagine-art/seedance-2.5-api) for its examples.
+**Kling 4 vs Seedance 2.5: which should I use?** Kling 4: 3 to 30 s, 720p or 1080p. Seedance 2.5: 3 to 12 s, 480p to 1080p, multi-shot prompts. Both made the same tea clip [above](#same-prompt-4-models); see [Seedance 2.5 API](https://github.com/imagine-art/seedance-2.5-api) for its examples.
 
 **Is text-to-video available?** Not through the API: `image_url` is required. Make the start frame with any image model, as in the quickstart.
 
