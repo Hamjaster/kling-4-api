@@ -4,7 +4,7 @@
 
 **TL;DR:** Kling 4 is Kuaishou's video model for fast, physical motion. Through the ImagineArt API it animates one start image into a 3 to 30 second clip at 720p or 1080p, with sound. It costs $0.093 per second at 720p ($0.465 for a 5 s clip) and $0.141 per second at 1080p.
 
-[![GitHub stars](https://img.shields.io/github/stars/imagine-art/kling-4-api?style=flat)](https://github.com/imagine-art/kling-4-api/stargazers) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE) [![Powered by ImagineArt](https://img.shields.io/badge/Powered_by-ImagineArt-111111)](https://platform.imagine.art/models/kling/kling-4?utm_source=github&utm_medium=repo&utm_campaign=kling-4-api&utm_content=badge)
+[![GitHub stars](https://img.shields.io/github/stars/imagine-art/kling-4-api?style=flat&label=stars)](https://github.com/imagine-art/kling-4-api) [![License: MIT](https://img.shields.io/badge/license-MIT-blue.svg)](./LICENSE) [![Powered by ImagineArt](https://img.shields.io/badge/Powered_by-ImagineArt-111111)](https://platform.imagine.art/models/kling/kling-4?utm_source=github&utm_medium=repo&utm_campaign=kling-4-api&utm_content=badge)
 
 <p align="center"><img src="./assets/hero.gif" width="800" alt="Kling 4 API example clip: A huge whale breaches out of a misty arctic sea right beside a small red kayak, water cascading off its body i"></p>
 
